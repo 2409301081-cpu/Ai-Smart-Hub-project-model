@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore artificial intelligence, popular AI tools and real-world applications with AI Smart Hub.">
+  <title>AI Smart Hub | Explore Artificial Intelligence</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="config.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="AI Smart Hub home"><span class="brand-mark">🤖</span><span>AI Smart Hub</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#tools">AI Tools</a>
+      <a href="#applications">Applications</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <span class="eyebrow">DISCOVER • LEARN • INNOVATE</span>
+        <h1>Explore the World of <span>Artificial Intelligence</span></h1>
+        <p>Discover how Artificial Intelligence is transforming education, business, communication and everyday life. Learn about AI tools and explore the future of technology.</p>
+        <a class="button button-primary" href="#tools">Explore AI Tools <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="ai-core">AI</div><span class="orbit-chip chip-one">✦</span><span class="orbit-chip chip-two">⌘</span><span class="orbit-chip chip-three">◎</span>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="section-heading"><span class="eyebrow">GET TO KNOW AI</span><h2>About Artificial Intelligence</h2></div>
+      <div class="about-card">
+        <div class="about-icon" aria-hidden="true">🧠</div>
+        <div>
+          <p>Artificial Intelligence (AI) is a technology that enables computers and machines to perform tasks that usually require human intelligence. It can help analyse information, solve problems, generate content and support better decision-making.</p>
+          <p>AI is becoming an important part of modern business, education, healthcare and communication.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tools-section" id="tools">
+      <div class="section-heading"><span class="eyebrow">USEFUL RESOURCES</span><h2>Popular AI Tools</h2><p>Explore some popular tools and learn what they can help you do.</p></div>
+      <div class="tool-grid">
+        <article class="tool-card"><div class="tool-icon chatgpt">✳</div><h3>ChatGPT</h3><p>An AI assistant that helps users write, learn, brainstorm, answer questions and generate ideas.</p><a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">Visit ChatGPT ↗</a></article>
+        <article class="tool-card"><div class="tool-icon gemini">✦</div><h3>Google Gemini</h3><p>An AI assistant that supports research, writing, planning and creative tasks.</p><a href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer">Visit Gemini ↗</a></article>
+        <article class="tool-card"><div class="tool-icon canva">C</div><h3>Canva AI</h3><p>Helps users create presentations, designs, graphics and creative visual content.</p><a href="https://www.canva.com/" target="_blank" rel="noopener noreferrer">Visit Canva ↗</a></article>
+        <article class="tool-card"><div class="tool-icon copilot">⌘</div><h3>Microsoft Copilot</h3><p>AI assistance for productivity, content generation, research and everyday tasks.</p><a href="https://copilot.microsoft.com/" target="_blank" rel="noopener noreferrer">Visit Copilot ↗</a></article>
+      </div>
+    </section>
+
+    <section class="section applications-section" id="applications">
+      <div class="section-heading"><span class="eyebrow">AI IN EVERYDAY LIFE</span><h2>Applications of AI</h2><p>Artificial Intelligence supports people and organisations across many fields.</p></div>
+      <div class="application-grid">
+        <article class="application-card"><span>🎓</span><h3>Education</h3><p>AI helps students learn, understand concepts, practice and organise study material.</p></article>
+        <article class="application-card"><span>🏢</span><h3>Business</h3><p>Businesses use AI for customer service, marketing, data analysis and automation.</p></article>
+        <article class="application-card"><span>🏥</span><h3>Healthcare</h3><p>AI supports medical research, healthcare data analysis and patient care.</p></article>
+        <article class="application-card"><span>🛒</span><h3>Shopping</h3><p>AI helps suggest products, personalise experiences and improve customer support.</p></article>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="contact-copy"><span class="eyebrow">WE WOULD LOVE TO HEAR FROM YOU</span><h2>Contact Us</h2><p>Have a question about AI? Send us a message.</p><div class="contact-note">Your message is sent to the AI Smart Hub demonstration API.</div></div>
+      <form class="contact-form" id="contactForm">
+        <label for="name">Your Name</label><input id="name" name="name" type="text" maxlength="80" placeholder="Enter your name" required>
+        <label for="email">Your Email</label><input id="email" name="email" type="email" maxlength="254" placeholder="Enter your email" required>
+        <label for="message">Your Message</label><textarea id="message" name="message" rows="4" maxlength="2000" placeholder="Write your question..." required></textarea>
+        <button class="button button-primary" type="submit" id="sendButton">Send Message</button>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="#home">🤖 AI Smart Hub</a>
+    <p>© <span id="year">2026</span> AI Smart Hub | Educational Website Project</p>
+    <p>Created as a Website Development Practical Project</p>
+  </footer>
+</body>
+</html>
